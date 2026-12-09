@@ -1,0 +1,81 @@
+customer_id,first_name,last_name,email,phone,city,country,signup_date,updated_at
+C00791,Hassan,Smith,hassan.smith791@gmail.com,+201063124490,Luxor,Egypt,2024-12-18,2026-10-11
+C00539,Yasmin,Johnson,yasmin.johnson539@gmail.com,+201521761279,Mansoura,Egypt,2025-09-23,2026-10-18
+C00800,Dina,Nabil,dina.nabil800@gmail.com,+201270945449,Beni Suef,Egypt,2024-12-31,2026-10-18
+C00448,Lea,Brown,lea.brown448@gmail.com,+966519966154,Jeddah,Saudi Arabia,2024-09-25,2026-10-09
+C00697,Dina,Adel,dina.adel697@gmail.com,+201557365168,Mansoura,Egypt,20240416,22-10-2026
+C00324,Mohamed,Samy,mohamed.samy324@gmail.com,+201028450513,Cairo,Egypt,2024-05-31,2026-10-23
+C00869,Omar,Haddad,omar.haddad869@gmail.com,+201513343647,Mansoura,Egypt,2024-10-30,2026-10-15
+C00168,Emily,Brown,emily.brown168@gmail.com,+201049609054,Mansoura,Egypt,2025-05-15,2026-10-06
+C00035,Salma,Schmidt,salma.schmidt35@gmail.com,+201018135295,Giza,Egypt,2025-08-02,17-Oct-26
+C00519,Dina,Johnson,dina.johnson519@gmail.com,+201155735904,Aswan,Egypt,2025/03/04,2026-10-13
+C00684,Lukas,Aziz,lukas.aziz684@gmail.com,+201145330756,Giza,Egypt,2025-05-06,2026-10-05
+C00212,Ahmed,Khalil,ahmed.khalil212@gmail.com,+201248848936,Luxor,Egypt,2025-05-09,2026-10-23
+C00346,Lea,Hassan,lea.hassan346@gmail.com,+201187619624,Luxor,Egypt,2025-09-23,06-10-2026
+C00565,Fatima,Schmidt,fatima.schmidt565@gmail.com,+971559474614,Dubai,United Arab Emirates,14.09.2024,2026-10-15
+C00763,Lukas,Aziz,lukas.aziz763@gmail.com,+966536259356,Jeddah,Saudi Arabia,2025-07-07,2026-10-06
+C00085,Michael,Adel,michael.adel85@gmail.com,+971585013879,Abu Dhabi,United Arab Emirates,18-05-2024,2026-10-29
+C00679,Hassan,Samy,hassan.samy679@gmail.com,+201275211190,Aswan,Egypt,2025-03-12,2026-10-04
+C00629,Michael,Smith,michael.smith629@gmail.com,+201126206227,Aswan,Egypt,2025-03-10,2026-10-05
+C00880,Omar,Haddad,omar.haddad880@gmail.com,+201116565770,Beni Suef,Egypt,2024-03-05,2026-10-20
+C00192,Laila,Brown,laila.brown192@gmail.com,+201118815720,Aswan,Egypt,20241101,2026-10-07
+C00135,Mona,Adel,mona.adel135@gmail.com,+201046173157,Beni Suef,Egypt,20231106,11-Oct-26
+C00191,Lukas,Hassan,lukas.hassan191@gmail.com,+201524490391,Mansoura,Egypt,11-Aug-24,2026-10-05
+C00407,Fatima,Nasser,fatima.nasser407@gmail.com,+201071957885,Aswan,Egypt,2025-03-26,2026-10-15
+C00946,Anna,Haddad,anna.haddad946@gmail.com,+971506763748,Dubai,United Arab Emirates,08/01/2024,2026-10-16
+C00692,Hassan,Johnson,hassan.johnson692@gmail.com,+201115745651,Mansoura,Egypt,"Sep 13, 2024","Oct 01, 2026"
+C00569,Lukas,Saad,lukas.saad569@gmail.com,+971559611430,Dubai,United Arab Emirates,2023-11-29,2026-10-12
+C00530,Emily,Samy,emily.samy530@gmail.com,+971558040612,Abu Dhabi,United Arab Emirates,27/08/2024,2026-10-01
+C00028,Dina,Aziz,dina.aziz28@gmail.com,+201151837852,Alexandria,Egypt,2024-03-23,2026-10-12
+C00533,Karim,Brown,karim.brown533@gmail.com,+201212694823,Mansoura,Egypt,23-08-2025,2026-10-19
+C00931,Anna,Nabil,anna.nabil931@gmail.com,+201536261929,Beni Suef,Egypt,2024-08-23,2026-10-25
+C00934,Sophie,Nabil,sophie.nabil934@gmail.com,+491758130627,Munich,Germany,13 September 2024,2026-10-12
+C00933,Jonas,Schmidt,jonas.schmidt933@gmail.com,+18267227622,New York,United States,2025-09-18,2026-10-16
+C00269,Lea,Schmidt,lea.schmidt269@gmail.com,+966502258981,Dammam,Saudi Arabia,2024-12-19,14-Oct-26
+C00552,Yasmin,Weber,yasmin.weber552@gmail.com,+966571207430,Dammam,Saudi Arabia,12-04-2024,22-10-2026
+C00283,Michael,Nasser,michael.nasser283@gmail.com,+201070394554,Beni Suef,Egypt,09-12-2023,2026-10-09
+C00002,Lea,Samy,lea.samy2@gmail.com,+971568078673,Abu Dhabi,United Arab Emirates,2025-06-29,30.10.2026
+C00848,Omar,Weber,omar.weber848@gmail.com,+4916231277197,Munich,Germany,20240307,25.10.2026
+C00348,Fatima,Johnson,fatima.johnson348@gmail.com,+201196104027,Giza,Egypt,20250326,29/10/2026
+C00924,Mahmoud,Fathy,mahmoud.fathy924@gmail.com,+966565002629,Dammam,Saudi Arabia,2024-01-31,2026-10-23
+C00389,Karim,Mueller,karim.mueller389@gmail.com,+201163458386,Mansoura,Egypt,2024-02-03,2026-10-01
+C00024,Ali,Nabil,ali.nabil24@gmail.com,+201090388981,Cairo,Egypt,2024-03-23,21-Oct-26
+C00406,Farida,Saad,farida.saad406@gmail.com,+201225285764,Cairo,Egypt,20-Aug-24,04.10.2026
+C00395,Mariam,Adel,mariam.adel395@gmail.com,+201570242778,Aswan,Egypt,2025-03-19,"Oct 21, 2026"
+C00268,Jonas,Smith,jonas.smith268@gmail.com,+201515684813,Alexandria,Egypt,02-Oct-24,"Oct 12, 2026"
+C00794,Anna,Aziz,anna.aziz794@gmail.com,+201018022882,Luxor,Egypt,2023-12-26,02-10-2026
+C00183,Ali,Aziz,ali.aziz183@gmail.com,+12709834394,Austin,United States,20241020,03/10/2026
+C00239,Mohamed,Mueller,mohamed.mueller239@gmail.com,+4917021703455,Berlin,Germany,2025-05-15,2026-10-29
+C00317,Anna,Adel,anna.adel317@gmail.com,+966546007984,Dammam,Saudi Arabia,2025-01-17,2026-10-23
+C00647,Lea,Adel,lea.adel647@gmail.com,+201195065651,Luxor,Egypt,2024-06-30,2026-10-19
+C00524,Nour,Fathy,nour.fathy524@gmail.com,+971521030163,Sharjah,United Arab Emirates,2025-05-19,2026-10-23
+C00739,Mahmoud,Weber,mahmoud.weber739@gmail.com,+971563994493,Dubai,United Arab Emirates,11.07.2025,2026-10-10
+C00615,Omar,Smith,omar.smith615@gmail.com,+201211658959,Beni Suef,Egypt,2025-01-02,2026-10-23
+C00695,Lukas,Adel,lukas.adel695@gmail.com,+4917577525600,Hamburg,Germany,12 February 2024,10.10.2026
+C00764,Sara,Fathy,sara.fathy764@gmail.com,+971555550787,Dubai,United Arab Emirates,2023-12-06,12/10/2026
+C00744,John,Haddad,john.haddad744@gmail.com,+18355229066,New York,United States,11-Sep-24,2026-10-25
+C00152,Anna,Nabil,anna.nabil152@gmail.com,+201223470708,Luxor,Egypt,2025-05-20,2026-10-17
+C00796,Sara,Haddad,sara.haddad796@gmail.com,+971584237420,Dubai,United Arab Emirates,04/07/2024,2026-10-13
+C00247,Fatima,Saad,fatima.saad247@gmail.com,+491708148018,Hamburg,Germany,2025-08-30,2026-10-13
+C00201,Tarek,Aziz,tarek.aziz201@gmail.com,+201130767532,Beni Suef,Egypt,13-02-2024,2026-10-23
+C00806,Ali,Samy,ali.samy806@gmail.com,+201580574548,Alexandria,Egypt,2024-08-25,11-Oct-26
+C00766,Salma,Farouk,salma.farouk766@gmail.com,+201198855162,Aswan,Egypt,2025-05-21,"Oct 21, 2026"
+C00532,Michael,Johnson,michael.johnson532@gmail.com,+971584784650,Abu Dhabi,United Arab Emirates,2023-11-30,2026-10-28
+C00897,Laila,Nabil,laila.nabil897@gmail.com,+966577944979,Riyadh,Saudi Arabia,2024-10-18,2026-10-20
+C00954,Emily,Al-Farsi,emily.alfarsi954@gmail.com,+4915780932574,Berlin,Germany,2025-07-02,20261012
+C00404,Salma,Aziz,salma.aziz404@gmail.com,+201174291599,Mansoura,Egypt,2024-01-18,2026-10-17
+C00678,Ali,Nasser,ali.nasser678@gmail.com,+201197976094,Beni Suef,Egypt,2024-09-26,10 October 2026
+C00428,Youssef,Mueller,youssef.mueller428@gmail.com,+201160104292,Cairo,Egypt,2025-05-30,21-10-2026
+C00294,Lea,Schmidt,lea.schmidt294@gmail.com,+17277752739,Seattle,United States,2024-09-12,2026-10-16
+C00267,Omar,Mansour,omar.mansour267@gmail.com,+201590882505,Beni Suef,Egypt,2024/11/17,"Oct 02, 2026"
+C00202,Anna,Johnson,anna.johnson202@gmail.com,+201225419645,Giza,Egypt,2024-10-03,2026-10-27
+C00126,Mona,Ibrahim,mona.ibrahim126@gmail.com,+966534540415,Riyadh,Saudi Arabia,20250617,2026-10-06
+C00291,Yasmin,Fathy,yasmin.fathy291@gmail.com,+966537813102,Dammam,Saudi Arabia,2024-05-20,18-10-2026
+C00077,Dina,Aziz,dina.aziz77@gmail.com,+201240150759,Mansoura,Egypt,"Jan 29, 2025",18.10.2026
+C01000,Salma,Hassan,salma.hassan1000@gmail.com,+966582605308,Jeddah,Saudi Arabia,2025-05-29,20-10-2026
+C00097,Mohamed,Schmidt,mohamed.schmidt97@gmail.com,+201014164775,Aswan,Egypt,2023-11-29,2026-10-24
+C00591,Ahmed,Ibrahim,ahmed.ibrahim591@gmail.com,+966506405839,Jeddah,Saudi Arabia,2024-09-09,20261010
+C00333,Ahmed,Mueller,ahmed.mueller333@gmail.com,+971523944316,Abu Dhabi,United Arab Emirates,06.11.2023,2026-10-10
+C00987,Lea,Nabil,lea.nabil987@gmail.com,+201042572300,Aswan,Egypt,2024-06-01,2026-10-27
+C00888,Farida,Al-Farsi,farida.alfarsi888@gmail.com,+17387886797,Seattle,United States,16-01-2024,"Oct 23, 2026"
+C00750,Yasmin,Adel,yasmin.adel750@gmail.com,+201259113508,Luxor,Egypt,08/01/2024,11 October 2026
