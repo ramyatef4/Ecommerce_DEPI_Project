@@ -1,0 +1,8 @@
+.env
+logs/
+__pycache__/
+*.pyc
+Team_project_data/data/clean/
+employee/
+plugins/
+config/
